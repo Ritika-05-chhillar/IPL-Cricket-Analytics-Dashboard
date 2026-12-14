@@ -76,3 +76,6 @@ Ritika Chhillar
 
 Aspiring Data Analyst | Excel | SQL | Power BI | Python
 
+## 📸 Dashboard Preview
+
+![IPL Cricket Analytics Dashboard](dashboard.png)
