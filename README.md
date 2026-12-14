@@ -78,4 +78,4 @@ Aspiring Data Analyst | Excel | SQL | Power BI | Python
 
 ## 📸 Dashboard Preview
 
-![IPL Cricket Analytics Dashboard](dashboard.png)
+![IPL Cricket Analytics Dashboard](Screenshot%202026-12-14%20173615.png)
